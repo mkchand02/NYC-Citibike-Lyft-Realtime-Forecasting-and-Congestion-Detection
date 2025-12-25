@@ -1,0 +1,2 @@
+# NYC-Citibike-Lyft-Realtime-Forecasting-and-Congestion-Detection
+We develop &amp; compare 3 forecasting approaches to predict available bikes, available docks, and station occupancy at an hourly resolution across the NYC Citi Bike network. Using a large-scale station-status dataset derived from Open Bus Project feeds (2015–2019), we evaluate a global multi-output LSTM, XGBoost model, &amp; also ARIMA/ARIMAX baselines.
